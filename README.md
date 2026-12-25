@@ -1,25 +1,6 @@
-
-<!--
-  GitHub Profile README — Muhammad Muaaz Ali
-  Theme: Midnight Purple
-  Place this file in the root of the profile repository:
-  https://github.com/MuhammadMuaazAliCODER/MuhammadMuaazAliCODER
--->
-
 <div align="center">
 
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=255&color=0:080611,35:1C123A,75:51247D,100:0B0718&text=Muhammad%20Muaaz%20Ali&fontSize=58&fontColor=FFFFFF&fontAlignY=36&desc=FULL%20STACK%20SOFTWARE%20ENGINEER%20%E2%80%A2%20CREATOR%20%26%20BUILDER&descSize=17&descColor=DDD0FF&descAlignY=59&animation=fadeIn"
-    width="100%"
-    alt="Muhammad Muaaz Ali — Full Stack Software Engineer"
-  />
-
-  <a href="https://readme-typing-svg.demolab.com/">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3300&pause=1000&color=C4B5FD&center=true&vCenter=true&repeat=true&width=740&height=50&lines=Building+real-time+apps+that+connect+people;React+%E2%80%A2+Next.js+%E2%80%A2+FastAPI+%E2%80%A2+Node.js;Exploring+AI+integration+%26+automation;Designing+for+performance+and+scale"
-      alt="Building real-time apps, full-stack products, and intelligent systems"
-    />
-  </a>
+<img src="./assets/hero.svg" width="100%" alt="Muhammad Muaaz Ali, Full Stack Software Engineer" />
 
   <p>
     <a href="https://codewithmuaaz.online"><img src="https://img.shields.io/badge/Portfolio-151022?style=for-the-badge&logo=vercel&logoColor=C4B5FD" alt="Portfolio" /></a>
@@ -32,31 +13,13 @@
 
 </div>
 
----
-
 ## ✦ About Me
 
-I'm **Muhammad Muaaz Ali**, a **Full Stack Software Engineer** and **Computer Science student at UET Lahore, KSK Campus**, based in Lahore, Pakistan 🇵🇰.
+<img src="./assets/terminal.svg" width="100%" alt="About Muaaz: Full Stack Software Engineer, CS at UET Lahore KSK, 5+ years of development experience" />
 
-With **5+ years of development experience**, I enjoy turning ambitious ideas into practical software—from modern web interfaces to real-time communication systems. My interests include **system design, AI integration, automation, and cloud-backed applications**.
-
-- 🔭 **Building:** [SOKVIA](https://sokvia.vercel.app) — a full-stack real-time communication platform.
-- 🧠 **Exploring:** AI-powered features, scalable architecture, and developer automation.
-- 🧩 **Engineering mindset:** Thoughtful UX, maintainable code, and reliable systems.
-- 🎓 **Studying:** Computer Science at the University of Engineering and Technology, Lahore (KSK Campus).
-- 🌍 **Based in:** Lahore, Pakistan.
-
-```typescript
-const muaaz = {
-  role: "Full Stack Software Engineer",
-  experience: "5+ years",
-  university: "UET Lahore — KSK Campus",
-  interests: ["Real-time systems", "AI integration", "Automation", "System design"],
-  principle: "Build with purpose. Design for people. Engineer for scale."
-};
-```
-
----
+- 🔭 **Building:** [SOKVIA](https://sokvia.vercel.app), a full-stack real-time communication platform
+- 🧠 **Exploring:** AI-powered features, scalable architecture and developer automation
+- 🌍 **Based in:** Lahore, Pakistan 🇵🇰
 
 ## ⚡ Tech Stack
 
@@ -104,24 +67,16 @@ const muaaz = {
 
 ## 🚀 Featured Project
 
+<a href="https://sokvia.vercel.app"><img src="./assets/sokvia.svg" width="100%" alt="SOKVIA architecture: React, FastAPI gateway, Python TCP server, MongoDB Atlas, Cloudinary and WebRTC calls" /></a>
+
 <div align="center">
 
-  <a href="https://sokvia.vercel.app">
-    <img src="https://img.shields.io/badge/SOKVIA-REAL--TIME%20COMMUNICATION-7C3AED?style=for-the-badge&labelColor=151022" alt="SOKVIA real-time communication" />
-  </a>
-
-  <br/><br/>
-
-  **A full-stack communication platform built around real-time interaction.**
-
-  Private and group chats, voice and video calling, media sharing, secure authentication, in-app notifications, and an administrator dashboard—all in one connected experience.
-
-  <br/>
-
-  <a href="https://sokvia.vercel.app"><img src="https://img.shields.io/badge/Explore%20SOKVIA-Live%20App-A78BFA?style=for-the-badge&logo=vercel&logoColor=white&labelColor=151022" alt="Explore the live SOKVIA app" /></a>
+<a href="https://sokvia.vercel.app"><img src="https://img.shields.io/badge/Explore%20SOKVIA-Live%20App-7C3AED?style=for-the-badge&logo=vercel&logoColor=white&labelColor=151022" alt="Explore SOKVIA" /></a>
 
 </div>
 
+<details>
+<summary><strong>🔍 Under the hood</strong></summary>
 <br/>
 
 | Layer | Technologies & Architecture |
@@ -133,14 +88,8 @@ const muaaz = {
 | **Storage** | MongoDB Atlas · Cloudinary |
 | **Experience** | Group messaging · Media sharing · Notifications · Admin controls |
 
-<details>
-<summary><strong>🔍 What makes SOKVIA interesting?</strong></summary>
-<br/>
-
-- **Real-time architecture:** Native WebSockets connect the React client with a FastAPI gateway and Python TCP messaging layer.
-- **Full communication stack:** Private messages, groups, media, voice notes, and one-to-one calling.
-- **Secure by design:** Authenticated sessions, role-based access, and authorized media delivery.
-- **Built for people:** Responsive layouts, dark/light modes, avatar cropping, and notification preferences.
+- **Secure by design:** authenticated sessions, role-based access and authorized media delivery
+- **Built for people:** responsive layouts, dark/light modes, avatar cropping and notification preferences
 
 </details>
 
@@ -150,31 +99,20 @@ const muaaz = {
 
 <div align="center">
 
-  <a href="https://github.com/MuhammadMuaazAliCODER">
-    <img width="49%" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=MuhammadMuaazAliCODER&show_icons=true&hide_border=true&bg_color=0B0915&title_color=C4B5FD&text_color=E9DDFF&icon_color=A78BFA&rank_icon=github" />
-  </a>
-  <a href="https://github.com/MuhammadMuaazAliCODER">
-    <img width="49%" alt="GitHub streak" src="https://nirzak-streak-stats.vercel.app/?user=MuhammadMuaazAliCODER&hide_border=true&background=0B0915&ring=A78BFA&fire=C084FC&currStreakLabel=C4B5FD&sideLabels=C4B5FD&dates=AAA0BA&stroke=2B2140" />
-  </a>
+<img height="180" src="https://raw.githubusercontent.com/MuhammadMuaazAliCODER/MuhammadMuaazAliCODER/output/stats.svg" alt="GitHub stats" />
+<img height="180" src="https://raw.githubusercontent.com/MuhammadMuaazAliCODER/MuhammadMuaazAliCODER/output/top-langs.svg" alt="Most used languages" />
 
-  <br/><br/>
+<br/><br/>
 
-  <img width="70%" alt="Most used languages on GitHub" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadMuaazAliCODER&layout=compact&langs_count=8&hide_border=true&bg_color=0B0915&title_color=C4B5FD&text_color=E9DDFF" />
+<img width="70%" alt="GitHub streak" src="https://nirzak-streak-stats.vercel.app/?user=MuhammadMuaazAliCODER&hide_border=true&background=0B0915&ring=A78BFA&fire=C084FC&currStreakLabel=C4B5FD&sideLabels=C4B5FD&dates=AAA0BA&stroke=2B2140" />
 
-  <br/><br/>
+<br/><br/>
 
-  <img width="98%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadMuaazAliCODER&bg_color=0B0915&color=C4B5FD&line=8B5CF6&point=E9D5FF&area=true&area_color=5B21B6&hide_border=true&radius=12" />
+<img width="98%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadMuaazAliCODER&bg_color=0B0915&color=C4B5FD&line=8B5CF6&point=E9D5FF&area=true&area_color=5B21B6&hide_border=true&radius=12" />
 
-</div>
+<br/><br/>
 
----
-
-## 🐍 Contribution Journey
-
-<div align="center">
-
-  <!-- Requires a GitHub Action that generates the SVG to the `output` branch. -->
-  <img width="98%" alt="Animated contribution snake" src="https://raw.githubusercontent.com/MuhammadMuaazAliCODER/MuhammadMuaazAliCODER/output/github-contribution-grid-snake-dark.svg" />
+<img width="98%" src="https://raw.githubusercontent.com/MuhammadMuaazAliCODER/MuhammadMuaazAliCODER/output/github-contribution-grid-snake-dark.svg" alt="Snake eating my contribution graph" />
 
 </div>
 
@@ -184,18 +122,13 @@ const muaaz = {
 
 <div align="center">
 
-**Have an idea, project, or interesting engineering challenge? Let's talk.**
-
-<br/>
-
 <a href="https://codewithmuaaz.online"><img src="https://img.shields.io/badge/Visit%20My%20Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/muhammad-muaaz-ali-6373ab2a3/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-151022?style=for-the-badge&logo=linkedin&logoColor=C4B5FD" alt="LinkedIn" /></a>
 <a href="mailto:muaazaliwork@gmail.com"><img src="https://img.shields.io/badge/Send%20an%20Email-151022?style=for-the-badge&logo=gmail&logoColor=C4B5FD" alt="Email" /></a>
 
+
 <br/><br/>
 
-*Build with purpose. Design for people. Engineer for scale.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:0B0718,40:51247D,100:080611" width="100%" alt="Midnight purple wave footer" />
+<img src="./assets/footer.svg" width="100%" alt="Let's build something great" />
 
 </div>
